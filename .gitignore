@@ -1,0 +1,4 @@
+node_modules/
+dist/
+backend/k1-report.json
+.env
